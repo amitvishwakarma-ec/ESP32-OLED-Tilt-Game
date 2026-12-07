@@ -2,6 +2,11 @@
 
 A motion-controlled mini arcade game built on a 30-pin ESP32 using an MPU-6050 accelerometer/gyroscope and a 0.96" I2C OLED display, driven with raw `Wire.h` I2C register reads and a tactile button for state control.
 
+## Demo
+| Home Screen | Game Over Screen |
+| :---: | :---: |
+| ![ESP32 OLED Tilt Game Home Screen](./assets/tilt-game-home.jpg) | ![ESP32 OLED Tilt Game Game Over Screen](./assets/tilt-game-gameover.jpg) |
+
 ## Features
 - **Home, Pause & Game Over States:** Clean state flow (`HOME` → `PLAYING` / `PAUSED` → `GAMEOVER`) with a physical button and shake-to-start/restart support.
 - **Auto-Calibration on Boot:** Samples resting accelerometer readings at startup to set a baseline center offset.
