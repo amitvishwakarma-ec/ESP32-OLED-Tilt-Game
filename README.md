@@ -5,7 +5,7 @@ A motion-controlled mini arcade game built on a 30-pin ESP32 using an MPU-6050 a
 ## Demo
 | Home Screen | Game Over Screen |
 | :---: | :---: |
-| ![ESP32 OLED Tilt Game Home Screen](./assets/tilt-game-home.jpg) | ![ESP32 OLED Tilt Game Game Over Screen](./assets/tilt-game-gameover.jpg) |
+| ![ESP32 OLED Tilt Game Home Screen](./tilt-game-home.jpg) | ![ESP32 OLED Tilt Game Game Over Screen](./tilt-game-gameover.jpg) |
 
 ## Features
 - **Home, Pause & Game Over States:** Clean state flow (`HOME` → `PLAYING` / `PAUSED` → `GAMEOVER`) with a physical button and shake-to-start/restart support.
